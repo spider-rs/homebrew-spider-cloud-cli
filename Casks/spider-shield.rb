@@ -1,7 +1,7 @@
 # Rendered by spider-shield scripts/package-manifests.sh from the release's SHA256SUMS; bump with scripts/bump-cask.sh.
 cask "spider-shield" do
-  version "0.1.22"
-  sha256 "06ca77159b35a1bd993fa02deffd4b13aa7a5389ddf450715d2104a4d4e42bd6"
+  version "0.1.30"
+  sha256 "9d23588da05fb683c47b43976b020abe7e92c9a113f847339b7f3cb21cf365c7"
 
   url "https://api.spider.cloud/data/download/shield/macos?version=#{version}&utm_source=homebrew"
   name "Spider Shield"
@@ -56,5 +56,5 @@ cask "spider-shield" do
         "~/Library/WebKit/com.spidercloud.shield",
       ]
 
-  caveats "Shield is free because it shares your connection. Terms: https://spider.cloud/shield/terms/"
+  caveats "Shield is free because it shares your connection. Open Spider Shield to finish setup. Terms: https://spider.cloud/shield/terms/"
 end
