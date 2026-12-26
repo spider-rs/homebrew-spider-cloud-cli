@@ -1,12 +1,12 @@
-# Rendered by spider-shield scripts/package-manifests.sh from the release's SHA256SUMS; bump with scripts/bump-cask.sh.
-cask "spider-shield" do
-  version "0.1.30"
-  sha256 "9d23588da05fb683c47b43976b020abe7e92c9a113f847339b7f3cb21cf365c7"
+# Rendered from the release's SHA256SUMS.
+cask "adbramble" do
+  version "0.1.34"
+  sha256 "283a27b8c75e400f6a771f8205d2d1f84ebb68531eff5a341cf93fff72729c3f"
 
   url "https://api.spider.cloud/data/download/shield/macos?version=#{version}&utm_source=homebrew"
-  name "Spider Shield"
-  desc "Blocks ads and trackers. Shield is free because it shares your connection"
-  homepage "https://spider.cloud/shield"
+  name "Adbramble"
+  desc "Blocks ads and trackers. Adbramble is free because it shares your connection"
+  homepage "https://adbramble.com/"
 
   livecheck do
     url "https://api.spider.cloud/data/shield/releases"
@@ -18,7 +18,7 @@ cask "spider-shield" do
   auto_updates true
   depends_on :macos
 
-  app "Spider Shield.app"
+  app "Adbramble.app"
 
   # The app installs a root LaunchDaemon that repoints the system resolver at
   # itself. `--uninstall-service` restores the saved DNS servers before it
@@ -56,5 +56,5 @@ cask "spider-shield" do
         "~/Library/WebKit/com.spidercloud.shield",
       ]
 
-  caveats "Shield is free because it shares your connection. Open Spider Shield to finish setup. Terms: https://spider.cloud/shield/terms/"
+  caveats "Adbramble is free because it shares your connection. Open Adbramble to finish setup. Terms: https://spider.cloud/shield/terms/"
 end
